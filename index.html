@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><title>İstanbul Dino</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#163055"><meta name="description" content="İstanbul'da geçen açık dünya dinozor oyunu">
+<meta property="og:title" content="İstanbul Dino"><meta property="og:description" content="Linki aç, Yükle'ye bas, oyna."><meta property="og:type" content="website"><meta property="og:image" content="https://masmak44-eng.github.io/istanbul-dino/i/icon-512.png">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="İstanbul Dino"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="i/icon-192.png"><link rel="apple-touch-icon" href="i/icon-180.png">
+<style>
+@font-face{font-family:"B2";font-weight:500;font-display:swap;src:url(f/b500-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"B2";font-weight:500;font-display:swap;src:url(f/b500-latin-ext.woff2) format("woff2");unicode-range:U+0100-024F}
+@font-face{font-family:"B2";font-weight:800;font-display:swap;src:url(f/b800-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"B2";font-weight:800;font-display:swap;src:url(f/b800-latin-ext.woff2) format("woff2");unicode-range:U+0100-024F}
+html,body{margin:0;height:100%;background:#163055}
+#g{position:fixed;inset:0;font:500 17px/1.4 "B2",system-ui,sans-serif;color:#fff6e4;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#g .bg{position:absolute;inset:0;background:62% 40%/cover no-repeat;opacity:0;transition:opacity .7s}
+#g .bg.on{opacity:1}
+#g .sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,33,60,.9),rgba(15,33,60,.62) 42%,rgba(15,33,60,0) 72%)}
+#g .in{position:absolute;inset:0;overflow:auto;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding:max(20px,env(safe-area-inset-top)) max(28px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(40px,env(safe-area-inset-left))}
+#g .c{width:min(400px,100%);flex:none}
+#g .hd{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+#g .hd img{width:84px;height:84px;border-radius:20px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+#g h1{font-size:38px;line-height:1;font-weight:800;margin:0}#g h1 b{color:#f3b740;font-weight:800}
+#g .hd p{margin:6px 0 0;font-size:16px}
+#g button{display:block;width:100%;border:0;border-radius:18px;font:inherit;cursor:pointer;color:inherit}
+#g .y{background:#d5322d;color:#fff;font-weight:800;font-size:26px;min-height:68px;box-shadow:0 5px 0 #8e1b1b;position:relative;overflow:hidden}
+#g .y:active{transform:translateY(3px);box-shadow:0 2px 0 #8e1b1b}
+#g .y[disabled]{background:#5d6b83;box-shadow:0 5px 0 #3c475b}
+#g .y i{position:absolute;left:0;top:0;bottom:0;width:0;background:#d5322d;transition:width .3s}
+#g .y span{position:relative}
+#g .n{background:rgba(255,246,228,.16);min-height:50px;margin-top:14px;font-size:18px}
+#g .s{margin:12px 2px 0;min-height:1.4em;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+#g ol{list-style:none;margin:0;padding:0;background:#fff6e4;color:#163055;border-radius:18px;overflow:hidden}
+#g li{display:flex;align-items:center;gap:12px;padding:12px 16px}#g li+li{border-top:1px solid #e6d9bd}
+#g li b{flex:none;width:30px;height:30px;border-radius:50%;background:#d5322d;color:#fff;display:grid;place-items:center;font-weight:800;line-height:1}
+#g li svg{flex:none;width:24px;height:24px;margin-left:auto}
+#g input{width:100%;box-sizing:border-box;border:0;border-radius:14px;padding:14px 16px;font:800 22px/1.2 "B2",system-ui;letter-spacing:.08em;text-transform:uppercase;color:#163055;background:#fff6e4;margin-bottom:12px;-webkit-user-select:text;user-select:text}
+#g button:focus-visible,#g input:focus-visible{outline:3px solid #f3b740;outline-offset:3px}
+@media (orientation:portrait){#g .bg{background-position:72% 0;bottom:26%}#g .sh{background:linear-gradient(180deg,rgba(15,33,60,0) 26%,rgba(15,33,60,.86) 56%,#0f213c 74%)}#g .in{justify-content:flex-end;padding-left:24px;padding-right:24px;padding-bottom:max(30px,env(safe-area-inset-bottom))}#g .c{width:min(460px,100%);margin:0 auto}}
+@media (max-height:430px) and (orientation:landscape){#g .hd{margin-bottom:10px}#g .hd img{width:58px;height:58px;border-radius:14px}#g h1{font-size:30px}#g .y{min-height:56px;font-size:22px}#g .n{min-height:42px;margin-top:11px;font-size:16px}#g .s{margin-top:8px;font-size:15px}#g li{padding:8px 14px;font-size:15px}}
+</style></head>
+<body><div id="g"><div class="bg"></div><div class="sh"></div><div class="in"><div class="c"><div class="hd"><img src="i/icon-192.png" alt=""><div><h1>İstanbul <b>Dino</b></h1><p>Boğaz’da dinozorlar uyandı!</p></div></div><div id="b"></div><p class="s" id="s" role="status"></p></div></div></div>
+<script>
+(async()=>{
+const IDX='9e70f1f2f644351e85837a22.bin',$=i=>document.getElementById(i),b=$('b'),st=t=>{$('s').innerHTML=t||''},nav=navigator;
+const ios=/iPhone|iPad|iPod/.test(nav.userAgent)||(nav.platform==='MacIntel'&&nav.maxTouchPoints>1),app=nav.standalone===true||matchMedia('(display-mode:standalone),(display-mode:fullscreen)').matches;
+const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const btn=(c,t,f)=>{const e=document.createElement('button');e.className=c;e.innerHTML='<i></i><span>'+t+'</span>';if(c==='n')e.firstChild.remove();e.onclick=f;b.appendChild(e);return e};
+let dip=null,onDip=null,done=false,pct=0,onPct=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.__dip=dip=e;onDip&&onDip()});
+if(!('serviceWorker'in nav)||!window.isSecureContext||!window.crypto?.subtle||!window.DecompressionStream){st('Bu pencere oyunu açamıyor. Linki '+(ios?'<b>Safari</b>':'<b>Chrome</b>')+' ile aç; cihazın güncel olsun.');return}
+const norm=c=>(c||'').toUpperCase().replace(/[^A-Z0-9]/g,''),KU=new URL('__key',location.href.split(/[?#]/)[0]).href;
+const derive=async c=>new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('istanbul-dino'),iterations:200000},await crypto.subtle.importKey('raw',new TextEncoder().encode(c),'PBKDF2',false,['deriveBits']),256));
+const stored=async()=>!!await(await caches.open('dinokey')).match(KU);
+// 1: right key, 0: wrong key, -1: no internet
+async function tryKey(c){let raw,x;try{raw=await derive(c);const r=await fetch('d/'+IDX);if(!r.ok)return-1;x=new Uint8Array(await r.arrayBuffer())}catch(e){return-1}try{await crypto.subtle.decrypt({name:'AES-GCM',iv:x.subarray(0,12)},await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']),x.subarray(12))}catch(e){return 0}await(await caches.open('dinokey')).put(KU,new Response(raw));LS.set('dinokod',c);const R=await nav.serviceWorker.getRegistration();R?.active?.postMessage('key');return 1}
+async function worker(){const R=await nav.serviceWorker.register('sw.js');await nav.serviceWorker.ready;if(!nav.serviceWorker.controller)await new Promise(ok=>{nav.serviceWorker.addEventListener('controllerchange',ok,{once:true});setTimeout(ok,4000)});if(!nav.serviceWorker.controller&&!sessionStorage.getItem('rl')){sessionStorage.setItem('rl','1');location.reload();await new Promise(()=>{})}return R}
+const fill=()=>nav.serviceWorker.controller?.postMessage('fill');
+nav.serviceWorker.addEventListener('message',e=>{const m=e.data||{};if(m.t==='fill'){pct=m.v;onPct&&onPct()}if(m.t==='done'){if(m.bad){st('İnternet yavaş ya da kesildi, dosyaların bir kısmı inmedi. Yeniden deniyorum…');setTimeout(fill,4000)}else{done=true;pct=100;onPct&&onPct()}}});
+async function play(){st('');b.innerHTML='';try{nav.storage?.persist?.()}catch(e){}fill();const l=document.createElement('link');l.rel='stylesheet';l.href='style.css';await new Promise(ok=>{l.onload=l.onerror=ok;document.head.appendChild(l)});
+ const d=document.createElement('div');d.innerHTML='<div id="ui"></div><div id="rot"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4"><rect x="19" y="6" width="26" height="52" rx="5"/><path d="M29 51h6"/></svg><span>Cihazı yan çevir</span></div>';while(d.firstChild)document.body.appendChild(d.firstChild);
+ const s=document.createElement('script');s.type='module';s.src='app.js';s.onload=()=>$('g').remove();s.onerror=()=>{$('ui').remove();$('rot').remove();l.remove();st('Oyun dosyası inemedi. İnternetini kontrol et.');btn('y','Yeniden dene',()=>location.reload())};document.body.appendChild(s)}
+function code(msg){b.innerHTML='';const i=document.createElement('input');i.placeholder='Davet kodu';i.autocomplete='off';i.spellcheck=false;i.setAttribute('aria-label','Davet kodu');b.appendChild(i);st(msg||'Bu oyun davetle açılıyor. Kod, sana gelen linkte # işaretinden sonraki kısım.');btn('y','Aç',async()=>{st('Bakılıyor…');const c=norm(i.value.split('#').pop()),r=c?await tryKey(c):0;if(r===1){try{history.replaceState(null,'','#'+c)}catch(e){}go()}else st(r?'İnternet yok gibi görünüyor. Bağlanıp yeniden dene.':'Kod tutmadı. Linkteki kodu aynen yaz.')})}
+function installed(){b.innerHTML='';const p=btn('y','',()=>play());p.disabled=true;onPct=()=>{p.querySelector('i').style.width=pct+'%';p.querySelector('span').textContent=done?'Hazır!':'İniyor… %'+pct;st(done?'<b>İstanbul Dino</b> ikonu ana ekranında. Oradan girebilirsin.':'İkon ana ekranına geliyor. Dosyalar bitene kadar bu sayfayı kapatma.');if(done){p.disabled=false;p.querySelector('span').textContent='Şimdi oyna'}};onPct()}
+async function ask(){const e=dip;dip=window.__dip=null;e.prompt();const r=await e.userChoice;if(r.outcome==='accepted'){fill();installed()}else landing()}
+function landing(){b.innerHTML='';onPct=null;
+ if(ios){const ol=document.createElement('ol');ol.innerHTML='<li><b>1</b><span>Alttaki ya da üstteki <strong>Paylaş</strong> simgesine dokun</span><svg viewBox="0 0 24 24" fill="none" stroke="#0a6ed1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M7 10H5v11h14V10h-2"/></svg></li><li><b>2</b><span><strong>Ana Ekrana Ekle</strong>’yi seç</span><svg viewBox="0 0 24 24" fill="none" stroke="#163055" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></li><li><b>3</b><span><strong>Ekle</strong>’ye dokun, ikon ekranına gelsin</span></li>';b.appendChild(ol);btn('n','Yüklemeden oyna',play);st('Paylaş simgesini görmüyorsan önce ••• düğmesine dokun.');return}
+ const y=btn('y','Yükle',()=>{if(dip)return ask();fill();y.disabled=true;const sp=y.querySelector('span'),t0=Date.now();const up=()=>{y.querySelector('i').style.width=pct+'%';if(!dip)sp.textContent='Hazırlanıyor… %'+pct};onPct=up;up();st('Oyun iniyor. Bitince Yükle düğmesi yeniden çıkacak.');
+  onDip=()=>{y.disabled=false;y.querySelector('i').style.width='100%';sp.textContent='Yükle';st('Hazır. Yükle’ye bas, ikon ekranına gelsin.')};
+  const iv=setInterval(()=>{if(dip||!y.isConnected){clearInterval(iv);return}if(done&&Date.now()-t0>9000||Date.now()-t0>60000){clearInterval(iv);y.remove();const ol=document.createElement('ol');ol.innerHTML='<li><b>1</b><span>Sağ üstteki <strong>⋮</strong> menüsüne dokun</span></li><li><b>2</b><span><strong>Ana ekrana ekle</strong> ya da <strong>Uygulamayı yükle</strong>’yi seç</span></li>';b.prepend(ol);st('İkon zaten ekranındaysa oradan girebilirsin.');onDip=()=>landing()}},1000)});
+ btn('n','Yüklemeden oyna',play);st('Yaklaşık 45 MB. İlk seferde Wi-Fi’da ol.');
+ nav.getInstalledRelatedApps?.().then(a=>{if(a.length&&!dip)st('Oyun bu cihazda yüklü. Ana ekranındaki <b>İstanbul Dino</b> ikonuna dokun.')}).catch(()=>{})}
+addEventListener('appinstalled',()=>{if($('g')){fill();installed()}});
+let W=null;
+async function go(){st('Açılıyor…');b.innerHTML='';try{await worker()}catch(e){st('Oyun başlatılamadı. Linki '+(ios?'Safari':'Chrome')+' ile aç, gizli sekme kullanma.');return}const im=new Image();im.onload=()=>{const e=document.querySelector('#g .bg');if(e){e.style.backgroundImage='url(t/key.webp)';e.classList.add('on')}};im.src='t/key.webp';if(app)return play();landing()}
+const h=norm(location.hash.slice(1)),old=LS.get('dinokod'),have=await stored().catch(()=>false);
+if(ios&&!app){document.querySelector('link[rel=manifest]').remove();if(!h&&old&&have)history.replaceState(null,'','#'+old)}
+if(have&&(!h||h===old))return go();
+if(h){st('Açılıyor…');const r=await tryKey(h);if(r===1)return go();if(have)return go();if(r===-1){st('İnternet yok gibi görünüyor. Bağlanıp yeniden dene.');btn('y','Yeniden dene',()=>location.reload());return}return code('Linkteki kod eksik kopyalanmış olabilir. Linki yeniden aç ya da kodu yaz.')}
+code()})();
+</script></body></html>

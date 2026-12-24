@@ -1,0 +1,45 @@
+{
+ "id": "istanbul-dino",
+ "name": "İstanbul Dino",
+ "short_name": "İstanbul Dino",
+ "description": "İstanbul’da geçen açık dünya dinozor oyunu",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#163055",
+ "theme_color": "#163055",
+ "categories": [
+  "games",
+  "kids"
+ ],
+ "icons": [
+  {
+   "src": "i/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "i/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "i/icon-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://masmak44-eng.github.io/istanbul-dino/manifest.webmanifest"
+  }
+ ]
+}
