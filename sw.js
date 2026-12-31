@@ -1,4 +1,4 @@
-const V='1.4.0',IDX='7abcb284a53e7799c57b9636.bin',C='idino-'+V,A='idino-assets',K='dinokey';
+const V='1.4.1',IDX='22ea1d7c01d2dcfcb368ee47.bin',C='idino-'+V,A='idino-assets',K='dinokey';
 const CORE=["./","f/b500-latin-ext.woff2","f/b500-latin.woff2","f/b700-latin-ext.woff2","f/b700-latin.woff2","f/b800-latin-ext.woff2","f/b800-latin.woff2","i/icon-180.png","i/icon-192.png","i/icon-512.png","i/icon-mask-512.png","manifest.webmanifest","version.json"],TY={js:'text/javascript',css:'text/css',json:'application/json',webp:'image/webp',png:'image/png',mp3:'audio/mpeg',woff2:'font/woff2'};
 let kp=null,ip=null;const fly={};
 const abs=p=>new URL(p,self.registration.scope).href;
